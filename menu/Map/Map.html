@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Map</title>
+    <link rel="stylesheet" type="text/css" href="menu/Map/map.css">
+ <style>
+        html,
+        body,
+        #viewDiv {
+            padding: 0;
+            margin: 0;
+            height: 100%;
+            width: 100%;
+            box-shadow: 0 0 15px #0ff, 0 0 40px #0ff;
+        }
+    </style>
+    <link rel="stylesheet" href="https://js.arcgis.com/4.18/esri/themes/light/main.css">
+    <script src="https://js.arcgis.com/4.18/"></script>
+</head>
+<body>
+    <nav class="menu">
+        <div id="name">Geomatrix</div>
+        <ul>
+            <li> <a class="menu-itme" href="D:\wep GIS\Full Stack\Full Stack\project\index.html"> Home </a> </li>
+            <li> <a class="menu-itme" href="D:\wep GIS\Full Stack\Full Stack\project\menu\Map\menu\3D Map.html"> 3D Map</a> </li>
+        </ul>
+    </nav>
+    <script>
+        require([
+            "esri/config",
+            "esri/Map",
+            "esri/views/MapView",
+
+        ], function (esriConfig, Map, MapView,) {
+            esriConfig.apiKey = "YOUR-API-KEY";
+            const map = new Map({ basemap: "osm" });
+            const view = new MapView({  map: map, zoom: 3, container: "viewDiv"  });
+        });
+    </script>
+    <div id="viewDiv"></div>
+</body>
+</html>

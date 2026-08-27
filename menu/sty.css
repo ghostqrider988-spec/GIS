@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: blanchedalmond;
+}
+
+.menu {
+    width: 100%;
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    height: 105px;
+}
+
+.menu #name {
+    float: left;
+    height: 50px;
+    padding: 25px 45px;
+    line-height: 50px;
+    font-size: 50px;
+    color: #0ff;
+    font-style: italic;
+}
+
+.menu>ul {
+    margin: 0;
+    padding: 0;
+    float: right;
+    list-style-type: none;
+}
+
+.menu>ul>li {
+    float: right;
+}
+
+.menu-itme {
+    display: inline-block;
+    padding: 30px 40px;
+    height: 45px;
+    line-height: 45px;
+    color: white;
+    text-decoration: none;
+}
+
+.menu-itme:hover {
+    color: #0ff;
+    box-shadow: 0 0 15px #0ff, 0 0 40px #0ff;
+}
